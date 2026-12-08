@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Danu Raditya is a multidisciplinary artist and designer crafting visuals that spark conversations."
+    />
+    <title>Danu Raditya — Artist &amp; Designer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Capriola&family=SN+Pro:ital,wght@0,200..900;1,200..900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        color-scheme: light;
+        --paper: #f2efea;
+        --ink: #9c2926;
+        --accent: #ff514e;
+        --tile: #d1d1d1;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        overflow-x: hidden;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: "SN Pro", sans-serif;
+        font-optical-sizing: auto;
+      }
+
+      .hero {
+        display: flex;
+        min-height: 410px;
+        justify-content: center;
+        padding: 137px 24px 38px;
+        text-align: center;
+        background:
+          radial-gradient(
+            ellipse 120% 100% at 50% 100%,
+            var(--paper) 55%,
+            transparent 100%
+          ),
+          linear-gradient(110deg, #ffe08a 0%, #ffdc7f 55%, #ffdc7d 100%);
+      }
+
+      .hero-copy {
+        width: min(100%, 800px);
+      }
+
+      .eyebrow {
+        margin: 0 0 2px;
+        font-size: clamp(16px, 2.1vw, 20px);
+        font-style: italic;
+        /* font-weight: 600; */
+        letter-spacing: 0.01em;
+      }
+
+      h1 {
+        margin: 0;
+        font-family: "Capriola", sans-serif;
+        font-size: clamp(58px, 10.8vw, 104px);
+        font-weight: 400;
+        letter-spacing: -0.075em;
+        line-height: 1.08;
+      }
+
+      .tagline {
+        margin: 4px 0 0;
+        font-size: clamp(22px, 3vw, 28px);
+        font-style: italic;
+        /* font-weight: 600; */
+        letter-spacing: 0.005em;
+        line-height: 1.02;
+      }
+
+      .category-nav {
+        padding: 76px 24px 40px;
+      }
+
+      .category-nav ul {
+        display: flex;
+        width: min(100%, 690px);
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 24px;
+        margin: 0 auto;
+        padding: 0;
+        list-style: none;
+        text-align: center;
+      }
+
+      .category-nav a {
+        color: var(--accent);
+        font-size: 15px;
+        /* font-weight: 500; */
+        line-height: 1.05;
+        text-decoration: none;
+        transition: color 160ms ease;
+      }
+
+      .category-nav a:hover,
+      .category-nav a:focus-visible {
+        color: var(--ink);
+      }
+
+      .category-nav a:focus-visible {
+        outline: 2px solid currentColor;
+        outline-offset: 5px;
+      }
+
+      .visual-cluster {
+        position: relative;
+        width: min(760px, calc(100% - 48px));
+        height: 253px;
+        margin: 0 auto;
+      }
+
+      .visual-cluster span {
+        position: absolute;
+        display: block;
+        background: #e6e6e6;
+      }
+
+      .cluster-one {
+        top: 9px;
+        left: 56px;
+        width: 104px;
+        height: 170px;
+      }
+
+      .cluster-two {
+        top: 51px;
+        left: 180px;
+        width: 104px;
+        height: 171px;
+      }
+
+      .cluster-three {
+        top: 98px;
+        left: 323px;
+        width: 66px;
+        height: 80px;
+      }
+
+      .cluster-four {
+        top: 0;
+        left: 451px;
+        width: 104px;
+        height: 170px;
+      }
+
+      .cluster-five {
+        top: 47px;
+        left: 569px;
+        width: 104px;
+        height: 171px;
+      }
+
+      .cluster-six {
+        top: 204px;
+        left: 0;
+        width: 45px;
+        height: 50px;
+      }
+
+      .portfolio {
+        display: grid;
+        gap: 38px;
+        margin-top: 189px;
+        padding-bottom: 40px;
+      }
+
+      .portfolio-row {
+        display: grid;
+        width: max-content;
+        grid-template-columns: repeat(3, 331px);
+        gap: 40px;
+        margin-left: max(4vw, calc((100vw - 1100px) / 2));
+      }
+
+      .portfolio-row:nth-child(even) {
+        transform: translateX(-206px);
+      }
+
+      .portfolio-tile {
+        display: block;
+        width: 331px;
+        aspect-ratio: 1.4;
+        background: var(--tile);
+      }
+
+      @media (max-width: 760px) {
+        .hero {
+          min-height: 360px;
+          padding-top: 120px;
+        }
+
+        .category-nav {
+          padding-top: 58px;
+        }
+
+        .category-nav ul {
+          gap: 16px;
+        }
+
+        .category-nav a {
+          font-size: 13px;
+        }
+
+        .visual-cluster {
+          transform: scale(0.82);
+          transform-origin: top center;
+          margin-bottom: -46px;
+        }
+
+        .portfolio {
+          margin-top: 150px;
+          gap: 20px;
+        }
+
+        .portfolio-row {
+          grid-template-columns: repeat(3, 35vw);
+          gap: 4vw;
+          margin-left: 4vw;
+        }
+
+        .portfolio-row:nth-child(even) {
+          transform: translateX(-22vw);
+        }
+
+        .portfolio-tile {
+          width: 35vw;
+        }
+      }
+
+      @media (max-width: 520px) {
+        .hero {
+          min-height: 330px;
+          padding: 111px 16px 30px;
+        }
+
+        h1 {
+          letter-spacing: -0.07em;
+        }
+
+        .category-nav {
+          padding: 48px 14px 34px;
+        }
+
+        .category-nav ul {
+          flex-wrap: wrap;
+          justify-content: center;
+          column-gap: 22px;
+          row-gap: 14px;
+        }
+
+        .category-nav li {
+          flex: 0 0 calc(33.333% - 18px);
+        }
+
+        .visual-cluster {
+          transform: scale(0.48);
+          margin-bottom: -132px;
+        }
+
+        .portfolio {
+          margin-top: 130px;
+          gap: 16px;
+        }
+
+        .portfolio-row {
+          grid-template-columns: repeat(2, calc((100vw - 48px) / 2));
+          gap: 16px;
+          margin-left: 16px;
+        }
+
+        .portfolio-row:nth-child(even) {
+          transform: none;
+        }
+
+        .portfolio-tile {
+          width: calc((100vw - 48px) / 2);
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+
+        *,
+        *::before,
+        *::after {
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Multidisciplinary Artist And Designer</p>
+        <h1>Danu Raditya</h1>
+        <p class="tagline">
+          Crafting Wonderful Visuals<br />That Spark Conversations
+        </p>
+      </div>
+    </header>
+
+    <nav class="category-nav" aria-label="Portfolio categories">
+      <ul>
+        <li><a href="#portfolio">Art</a></li>
+        <li>
+          <a href="#portfolio">Fashion &amp;<br />Textiles</a>
+        </li>
+        <li><a href="#portfolio">About Me</a></li>
+        <li><a href="#portfolio">Game Art</a></li>
+        <li><a href="#portfolio">Visual Design</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <div class="visual-cluster" aria-hidden="true">
+        <span class="cluster-one"></span>
+        <span class="cluster-two"></span>
+        <span class="cluster-three"></span>
+        <span class="cluster-four"></span>
+        <span class="cluster-five"></span>
+        <span class="cluster-six"></span>
+      </div>
+
+      <section
+        class="portfolio"
+        id="portfolio"
+        aria-label="Selected portfolio work"
+      >
+        <div class="portfolio-row" aria-hidden="true">
+          <div class="portfolio-tile"></div>
+          <div class="portfolio-tile"></div>
+          <div class="portfolio-tile"></div>
+        </div>
+        <div class="portfolio-row" aria-hidden="true">
+          <div class="portfolio-tile"></div>
+          <div class="portfolio-tile"></div>
+          <div class="portfolio-tile"></div>
+        </div>
+        <div class="portfolio-row" aria-hidden="true">
+          <div class="portfolio-tile"></div>
+          <div class="portfolio-tile"></div>
+          <div class="portfolio-tile"></div>
+        </div>
+        <div class="portfolio-row" aria-hidden="true">
+          <div class="portfolio-tile"></div>
+          <div class="portfolio-tile"></div>
+          <div class="portfolio-tile"></div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
